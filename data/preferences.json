@@ -1,0 +1,15 @@
+{
+    "settings": {
+        "font_size": "small",
+        "scientific_mode": true,
+        "high_contrast": false
+    },
+    "theme": "dark",
+    "history": [
+        {
+            "expression": "√(2",
+            "result": "1.414213562373",
+            "timestamp": "2026-07-08 23:30:41"
+        }
+    ]
+}
