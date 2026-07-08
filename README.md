@@ -1,8 +1,7 @@
-# Polished GUI Calculator (CustomTkinter Portfolio Piece)
+# Modern GUI Calculator
 
 A modern, professional-grade desktop calculator application built in Python using **CustomTkinter**. Designed as a portfolio piece, it showcases clean object-oriented architecture, modular design, safe Abstract Syntax Tree (AST) expression evaluation, and persistent user settings.
 
-![Aesthetic Calculator Preview](https://via.placeholder.com/600x400.png?text=Polished+CustomTkinter+Calculator+Preview)
 
 ## Features
 
@@ -64,7 +63,16 @@ graph TD
 ```
 
 ---
+## Technologies Used
 
+- Python 3
+- CustomTkinter
+- Abstract Syntax Tree (AST)
+- JSON
+- Logging
+- Pytest
+
+---
 ## Installation & Setup
 
 1. **Clone the project workspace directory.**
@@ -92,5 +100,7 @@ Execute tests using:
 ```bash
 pytest tests/test_calculator.py
 ```
+## License
 
+This project is licensed under the MIT License.
 ---
